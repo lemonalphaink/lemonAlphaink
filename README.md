@@ -1,7 +1,7 @@
-# Hi there, I'm lemonAlpha23 👋
+# Hi there, I'm lemonAlphaink 👋
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=lemonAlpha23&style=flat-square&color=blue" alt="Visitor Count" />
+  <img src="https://komarev.com/ghpvc/?username=lemonAlphaink&style=flat-square&color=blue" alt="Visitor Count" />
 </p>
 
 ---
@@ -9,9 +9,9 @@
 ### 📊 数据统计
 
 <p align="center">
-  <img src="https://github-readme-stats-omega-rosy-96.vercel.app/api?username=lemonAlpha23&show_icons=true&v=1" height="165" alt="lemonAlpha23's GitHub stats" />
+  <img src="https://github-readme-stats-omega-rosy-96.vercel.app/api?username=lemonAlphaink&show_icons=true&v=1" height="165" alt="lemonAlpha23's GitHub stats" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github-readme-stats-omega-rosy-96.vercel.app/api/top-langs/?username=lemonAlpha23&layout=compact&show_icons=true" height="165" alt="Top Langs" />
+  <img src="https://github-readme-stats-omega-rosy-96.vercel.app/api/top-langs/?username=lemonAlphaink&layout=compact&show_icons=true" height="165" alt="Top Langs" />
 </p>
 
 ---
